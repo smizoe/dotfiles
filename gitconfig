@@ -23,7 +23,6 @@
   sl    = stash list
   wt    = worktree
 [init]
-  templatedir = ~/dotfiles/git_template
   defaultBranch = main
 [multiuser]
   confdir = ~/dotfiles/git_user_configs
